@@ -1,7 +1,12 @@
 import turtle
-screen=turtle.Screen()
-A=turtle.Turtle()
-for i in range(4):
-    A.forward(100)
-    A.right(90)
+
+screen = turtle.Screen()
+t=turtle.Turtle()
+
+t.color("blue")
+t.begin_fill()
+for i in range(6):
+    t.forward(100)
+    t.left(60)
+t.end_fill()
 turtle.done()
